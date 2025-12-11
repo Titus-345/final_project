@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://batja83vsfu4h"
+path="res://.godot/imported/fence-low-corner-curved.obj-8fa03a8c4aef0924c236189c0a5f19cc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence-low-corner-curved.obj-8fa03a8c4aef0924c236189c0a5f19cc.mesh"]
+
+source_file="res://Godot 3D Platformer - Assets/Models/Platformer/fence-low-corner-curved.obj"
+dest_files=["res://.godot/imported/fence-low-corner-curved.obj-8fa03a8c4aef0924c236189c0a5f19cc.mesh", "res://.godot/imported/fence-low-corner-curved.obj-8fa03a8c4aef0924c236189c0a5f19cc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fvvvwt8hg086"
+path="res://.godot/imported/roof-metal-poles.obj-3f86114aa0996d85a4e06806480f4cac.mesh"
+
+[deps]
+
+files=["res://.godot/imported/roof-metal-poles.obj-3f86114aa0996d85a4e06806480f4cac.mesh"]
+
+source_file="res://Urban_Pack/Models/OBJ format/roof-metal-poles.obj"
+dest_files=["res://.godot/imported/roof-metal-poles.obj-3f86114aa0996d85a4e06806480f4cac.mesh", "res://.godot/imported/roof-metal-poles.obj-3f86114aa0996d85a4e06806480f4cac.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

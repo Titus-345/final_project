@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://4fbbgvekc5kh"
+path="res://.godot/imported/wall-a-diagonal.obj-2bc67986c5f87c4abcb85ea789a15927.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-diagonal.obj-2bc67986c5f87c4abcb85ea789a15927.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/wall-a-diagonal.obj"
+dest_files=["res://.godot/imported/wall-a-diagonal.obj-2bc67986c5f87c4abcb85ea789a15927.mesh", "res://.godot/imported/wall-a-diagonal.obj-2bc67986c5f87c4abcb85ea789a15927.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

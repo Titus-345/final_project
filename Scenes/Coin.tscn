@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://x1xclpspty4g"]
+
+[ext_resource type="ArrayMesh" uid="uid://db4g1508xguky" path="res://Godot 3D Platformer - Assets/Models/Platformer/coin-bronze.obj" id="1_qrc3l"]
+[ext_resource type="Script" uid="uid://jxhsq1wu7ut4" path="res://Scripts/coin.gd" id="1_somhs"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_somhs"]
+radius = 0.23197822
+
+[node name="Coin" type="Area3D"]
+script = ExtResource("1_somhs")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_qrc3l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.6430394, 0, 0.1830993, 0)
+shape = SubResource("SphereShape3D_somhs")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

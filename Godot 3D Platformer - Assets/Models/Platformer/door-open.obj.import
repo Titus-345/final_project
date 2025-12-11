@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://evscj87wxcia"
+path="res://.godot/imported/door-open.obj-cb2a1363bd77ff072d0b3b8e069a7186.mesh"
+
+[deps]
+
+files=["res://.godot/imported/door-open.obj-cb2a1363bd77ff072d0b3b8e069a7186.mesh"]
+
+source_file="res://Godot 3D Platformer - Assets/Models/Platformer/door-open.obj"
+dest_files=["res://.godot/imported/door-open.obj-cb2a1363bd77ff072d0b3b8e069a7186.mesh", "res://.godot/imported/door-open.obj-cb2a1363bd77ff072d0b3b8e069a7186.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

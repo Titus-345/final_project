@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://jp7cx5bptamr"
+path="res://.godot/imported/balcony-ladder-bottom.obj-98c901895a1ee56318262b8816ae5bfd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/balcony-ladder-bottom.obj-98c901895a1ee56318262b8816ae5bfd.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/balcony-ladder-bottom.obj"
+dest_files=["res://.godot/imported/balcony-ladder-bottom.obj-98c901895a1ee56318262b8816ae5bfd.mesh", "res://.godot/imported/balcony-ladder-bottom.obj-98c901895a1ee56318262b8816ae5bfd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

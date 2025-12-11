@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://phakmxa7bbp6"
+path="res://.godot/imported/door-rotate.obj-73401c49ce0597da533dda50a37915c9.mesh"
+
+[deps]
+
+files=["res://.godot/imported/door-rotate.obj-73401c49ce0597da533dda50a37915c9.mesh"]
+
+source_file="res://Godot 3D Platformer - Assets/Models/Platformer/door-rotate.obj"
+dest_files=["res://.godot/imported/door-rotate.obj-73401c49ce0597da533dda50a37915c9.mesh", "res://.godot/imported/door-rotate.obj-73401c49ce0597da533dda50a37915c9.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

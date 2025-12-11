@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://w04rub2hcwbt"
+path="res://.godot/imported/detail-light-single.obj-5a288a16fc1536ff8a97896decc45978.mesh"
+
+[deps]
+
+files=["res://.godot/imported/detail-light-single.obj-5a288a16fc1536ff8a97896decc45978.mesh"]
+
+source_file="res://Urban_Pack/Models/OBJ format/detail-light-single.obj"
+dest_files=["res://.godot/imported/detail-light-single.obj-5a288a16fc1536ff8a97896decc45978.mesh", "res://.godot/imported/detail-light-single.obj-5a288a16fc1536ff8a97896decc45978.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

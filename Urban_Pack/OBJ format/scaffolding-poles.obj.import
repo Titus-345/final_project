@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bp11q8b5o1c0q"
+path="res://.godot/imported/scaffolding-poles.obj-374d3fb48eb6cc8ad6b721f27e7a52cf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/scaffolding-poles.obj-374d3fb48eb6cc8ad6b721f27e7a52cf.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/scaffolding-poles.obj"
+dest_files=["res://.godot/imported/scaffolding-poles.obj-374d3fb48eb6cc8ad6b721f27e7a52cf.mesh", "res://.godot/imported/scaffolding-poles.obj-374d3fb48eb6cc8ad6b721f27e7a52cf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

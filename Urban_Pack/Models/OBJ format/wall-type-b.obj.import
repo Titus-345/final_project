@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://csd71mmpfy5un"
+path="res://.godot/imported/wall-type-b.obj-032c721652302f74cf8e6fae6851f338.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-type-b.obj-032c721652302f74cf8e6fae6851f338.mesh"]
+
+source_file="res://Urban_Pack/Models/OBJ format/wall-type-b.obj"
+dest_files=["res://.godot/imported/wall-type-b.obj-032c721652302f74cf8e6fae6851f338.mesh", "res://.godot/imported/wall-type-b.obj-032c721652302f74cf8e6fae6851f338.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dnldqct7q3o28"
+path="res://.godot/imported/wall-c-flat.obj-61ead3d0f5298728fcd8106d7d00a90d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-c-flat.obj-61ead3d0f5298728fcd8106d7d00a90d.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/wall-c-flat.obj"
+dest_files=["res://.godot/imported/wall-c-flat.obj-61ead3d0f5298728fcd8106d7d00a90d.mesh", "res://.godot/imported/wall-c-flat.obj-61ead3d0f5298728fcd8106d7d00a90d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

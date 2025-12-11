@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dvvsq3m3jiwxt"
+path="res://.godot/imported/tree-shrub.obj-3775013ea3b7d953f0c3aa007d2be584.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree-shrub.obj-3775013ea3b7d953f0c3aa007d2be584.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/tree-shrub.obj"
+dest_files=["res://.godot/imported/tree-shrub.obj-3775013ea3b7d953f0c3aa007d2be584.mesh", "res://.godot/imported/tree-shrub.obj-3775013ea3b7d953f0c3aa007d2be584.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cjb3vgs0p3ijr"
+path="res://.godot/imported/flowers.obj-300e8287a299a2f00f03776110bead78.mesh"
+
+[deps]
+
+files=["res://.godot/imported/flowers.obj-300e8287a299a2f00f03776110bead78.mesh"]
+
+source_file="res://Godot 3D Platformer - Assets/Models/Platformer/flowers.obj"
+dest_files=["res://.godot/imported/flowers.obj-300e8287a299a2f00f03776110bead78.mesh", "res://.godot/imported/flowers.obj-300e8287a299a2f00f03776110bead78.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bkv3lg20lutl2"
+path="res://.godot/imported/wall-a-detail-painted.obj-1572b5a872934a942c6723b3899159fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-detail-painted.obj-1572b5a872934a942c6723b3899159fa.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/wall-a-detail-painted.obj"
+dest_files=["res://.godot/imported/wall-a-detail-painted.obj-1572b5a872934a942c6723b3899159fa.mesh", "res://.godot/imported/wall-a-detail-painted.obj-1572b5a872934a942c6723b3899159fa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

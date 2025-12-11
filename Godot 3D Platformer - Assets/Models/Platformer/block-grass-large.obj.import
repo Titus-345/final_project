@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://clen1uck8m3vu"
+path="res://.godot/imported/block-grass-large.obj-96a14c17338c6df57eb65e2e05c01096.mesh"
+
+[deps]
+
+files=["res://.godot/imported/block-grass-large.obj-96a14c17338c6df57eb65e2e05c01096.mesh"]
+
+source_file="res://Godot 3D Platformer - Assets/Models/Platformer/block-grass-large.obj"
+dest_files=["res://.godot/imported/block-grass-large.obj-96a14c17338c6df57eb65e2e05c01096.mesh", "res://.godot/imported/block-grass-large.obj-96a14c17338c6df57eb65e2e05c01096.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

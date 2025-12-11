@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b8hqux34jaaff"
+path="res://.godot/imported/platform-ramp.obj-e954e2c825130f74becf1976b290961d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/platform-ramp.obj-e954e2c825130f74becf1976b290961d.mesh"]
+
+source_file="res://Godot 3D Platformer - Assets/Models/Platformer/platform-ramp.obj"
+dest_files=["res://.godot/imported/platform-ramp.obj-e954e2c825130f74becf1976b290961d.mesh", "res://.godot/imported/platform-ramp.obj-e954e2c825130f74becf1976b290961d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

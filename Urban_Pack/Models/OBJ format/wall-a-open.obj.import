@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7fcu61khtgv"
+path="res://.godot/imported/wall-a-open.obj-634b2195e5a81f335c2d7e93f07c663f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-open.obj-634b2195e5a81f335c2d7e93f07c663f.mesh"]
+
+source_file="res://Urban_Pack/Models/OBJ format/wall-a-open.obj"
+dest_files=["res://.godot/imported/wall-a-open.obj-634b2195e5a81f335c2d7e93f07c663f.mesh", "res://.godot/imported/wall-a-open.obj-634b2195e5a81f335c2d7e93f07c663f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

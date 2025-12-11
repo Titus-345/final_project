@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2ci6jugntdj8"
+path="res://.godot/imported/wall-a-garage.obj-de0c63b4aae406c323c2c9b296b81885.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-garage.obj-de0c63b4aae406c323c2c9b296b81885.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/wall-a-garage.obj"
+dest_files=["res://.godot/imported/wall-a-garage.obj-de0c63b4aae406c323c2c9b296b81885.mesh", "res://.godot/imported/wall-a-garage.obj-de0c63b4aae406c323c2c9b296b81885.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bf1an6g1vnre4"
+path="res://.godot/imported/detail-bricks-type-b.obj-3d0b5c52337919002abd8511dcee9380.mesh"
+
+[deps]
+
+files=["res://.godot/imported/detail-bricks-type-b.obj-3d0b5c52337919002abd8511dcee9380.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/detail-bricks-type-b.obj"
+dest_files=["res://.godot/imported/detail-bricks-type-b.obj-3d0b5c52337919002abd8511dcee9380.mesh", "res://.godot/imported/detail-bricks-type-b.obj-3d0b5c52337919002abd8511dcee9380.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

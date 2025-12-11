@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://p3hfk7neqc2v"
+path="res://.godot/imported/wall-a-door.obj-e59152e3957bf2e139a89cd977d9c91d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-door.obj-e59152e3957bf2e139a89cd977d9c91d.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/wall-a-door.obj"
+dest_files=["res://.godot/imported/wall-a-door.obj-e59152e3957bf2e139a89cd977d9c91d.mesh", "res://.godot/imported/wall-a-door.obj-e59152e3957bf2e139a89cd977d9c91d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

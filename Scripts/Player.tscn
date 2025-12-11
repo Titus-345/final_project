@@ -1,0 +1,49 @@
+[gd_scene load_steps=9 format=3 uid="uid://cpqf41fuctdo8"]
+
+[ext_resource type="Script" uid="uid://cffojsucjgbfe" path="res://Scripts/player.gd" id="1_rpqav"]
+[ext_resource type="PackedScene" uid="uid://dx18c2w1vng4w" path="res://3d_Character/hero_male.glb" id="2_kyqiw"]
+[ext_resource type="Script" uid="uid://bt2rqseti2b2e" path="res://Scripts/hero_male.gd" id="3_gntrk"]
+[ext_resource type="Script" uid="uid://bxc5gk07skb2e" path="res://Scripts/collision_shape_3d.gd" id="4_dewec"]
+[ext_resource type="Texture2D" uid="uid://cxsmrjaiqml25" path="res://Godot 3D Platformer - Assets/Sprites/hud_heartFull.png" id="5_0tyi6"]
+[ext_resource type="FontFile" uid="uid://c61pc0i6v1udn" path="res://Fonts/Orbitron-ExtraBold.ttf" id="5_4k7ug"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qbkls"]
+radius = 0.20166016
+height = 0.9479675
+
+[sub_resource type="LabelSettings" id="LabelSettings_qohog"]
+font = ExtResource("5_4k7ug")
+font_size = 31
+
+[node name="Player" type="CharacterBody3D" groups=["Player"]]
+script = ExtResource("1_rpqav")
+cam_down_tilt = -20
+
+[node name="hero_male" parent="." instance=ExtResource("2_kyqiw")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+script = ExtResource("3_gntrk")
+
+[node name="Camera3D" type="Camera3D" parent="hero_male"]
+transform = Transform3D(-2, 2.606038e-08, -2.9514575e-07, -3.7017802e-08, 1.954662, 0.4234343, 2.939725e-07, 0.4234343, -1.954662, 0, 2.0667396, -2.2581973)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.54336613, 0, 0.43451554, 0)
+shape = SubResource("CapsuleShape3D_qbkls")
+script = ExtResource("4_dewec")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Score" type="Label" parent="CanvasLayer"]
+offset_left = 18.0
+offset_top = 22.0
+offset_right = 167.0
+offset_bottom = 62.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_qohog")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+offset_left = 64.0
+offset_top = 86.0
+offset_right = 117.0
+offset_bottom = 131.0
+texture = ExtResource("5_0tyi6")

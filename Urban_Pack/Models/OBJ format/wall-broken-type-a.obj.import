@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dk0gwstnqgliq"
+path="res://.godot/imported/wall-broken-type-a.obj-fa8425acae015b9f54bb2eb6f012efc9.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-broken-type-a.obj-fa8425acae015b9f54bb2eb6f012efc9.mesh"]
+
+source_file="res://Urban_Pack/Models/OBJ format/wall-broken-type-a.obj"
+dest_files=["res://.godot/imported/wall-broken-type-a.obj-fa8425acae015b9f54bb2eb6f012efc9.mesh", "res://.godot/imported/wall-broken-type-a.obj-fa8425acae015b9f54bb2eb6f012efc9.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

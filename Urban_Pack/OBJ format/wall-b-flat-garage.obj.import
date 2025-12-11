@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b5l6r8ls107g5"
+path="res://.godot/imported/wall-b-flat-garage.obj-3400ffaede00295249034e276526264f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-b-flat-garage.obj-3400ffaede00295249034e276526264f.mesh"]
+
+source_file="res://Urban_Pack/OBJ format/wall-b-flat-garage.obj"
+dest_files=["res://.godot/imported/wall-b-flat-garage.obj-3400ffaede00295249034e276526264f.mesh", "res://.godot/imported/wall-b-flat-garage.obj-3400ffaede00295249034e276526264f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
